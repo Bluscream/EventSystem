@@ -10,7 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\EventSystem.Core\EventSystem.Core.csproj" />
-    <PackageReference Include="System.Management" Version="9.0.23" />
+    <PackageReference Include="System.Management" Version="11.0.1" />
   </ItemGroup>
 
 </Project>
